@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+state/
+bait/
+digital_bait_report.html
+.venv/
+venv/
+.DS_Store
